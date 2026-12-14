@@ -217,8 +217,11 @@ Forensics rather than pure OSINT, but investigators frequently need both. All re
 | **Brand24, Mention, Talkwalker, Pulsar** | Brand-monitoring (also OSINT-lite for selectors) |
 | **Liferaft Navigator** | Threat / executive protection |
 | **OSINT.industries** | Selector-pivoting service, paid (generous free tier) |
+| **[UserSearch](https://usersearch.com/)** | Professional username, email and phone research across integrated public and premium data in one web platform |
 | **SpiderFoot HX** ([spiderfoot.net](https://www.spiderfoot.net/)) | Hosted, paid version of the OSS scanner |
 | **Ahmia Pro / DarkSearch Pro** | Dark-web search with subscription features |
+
+**UserSearch access:** Some username searches need no account. Full access requires an approved account and premium data is paid. The service is for professional use by adults aged 18 or over, subject to provider eligibility checks.
 
 ---
 

@@ -251,3 +251,31 @@ learn.microsoft.com/en-gb/training/modules/manage-security-controls-identity-acc
 * [Planning AI red-teaming](https://learn.microsoft.com/en-us/training/modules/introduction-ai-security-testing/3-planning-ai-red-teaming)
 * [Knowledge check](https://learn.microsoft.com/en-us/training/modules/introduction-ai-security-testing/4-knowledge-check)
 * [Summary](https://learn.microsoft.com/en-us/training/modules/introduction-ai-security-testing/5-summary)
+
+## AWS Skill Builder
+
+### AWS Solutions Architect (learning plan)
+
+#### Fundamentals of Architecting on AWS
+* [AWS Solutions Architect - Fundamentals of Architecting on AWS](https://skillbuilder.aws/learn/ACYHAC5Q6K/aws-solutions-architect--fundamentals-of-architecting-on-aws/HNFECXKH8Q?parentId=SAJSTUCC44) (5h, completed on December 22, 2026)
+
+#### Topics
+* Introduction
+  * Fundamentals of Architecting on AWS
+* Foundations of AWS Solution Design
+  * Module Introduction
+  * Solutions Architect Role
+  * Cloud Architecting
+  * AWS Well-Architected Tool
+  * Best Practices
+  * Tech Talk: AWS Well-Architected Framework
+* Introduction to the AWS Global Infrastructure
+  * Module Introduction
+  * AWS Global Infrastructure
+  * Security and the AWS Shared Responsibility Model
+  * Networking Fundamentals
+  * Compute as a Service
+  * Cloud Storage
+  * Database Services
+* Wrap-up
+  * Knowledge check

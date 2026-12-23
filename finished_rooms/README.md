@@ -298,3 +298,12 @@ learn.microsoft.com/en-gb/training/modules/manage-security-controls-identity-acc
 * Core benefits of AWS products and services
 * AWS Cloud services vs on-premises infrastructure
 * Practice Lab: static webpage hosting with Amazon S3
+
+#### AWS SimuLearn: Networking Concepts
+* [AWS SimuLearn: Networking Concepts](https://skillbuilder.aws/learn/XCEMH2NXKJ/aws-simulearn-networking-concepts/QN5P4AJMUV?parentId=SAJSTUCC44) (1h, completed on December 23, 2026)
+
+#### Topics
+* Key components of VPCs, subnets, internet gateways, and route tables
+* Advantages of VPC implementations
+* CIDR block notation and IP addressing
+* VPC traffic routing with gateways, NACLs, and security groups

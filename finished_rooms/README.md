@@ -289,3 +289,12 @@ learn.microsoft.com/en-gb/training/modules/manage-security-controls-identity-acc
 * Amazon EC2 instances across multiple Availability Zones for high availability
 * Practice Lab: launching an EC2 instance with a user data script
 * DIY: second EC2 instance in a different Availability Zone of the same Region
+
+#### AWS SimuLearn: Cloud Computing Essentials
+* [AWS SimuLearn: Cloud Computing Essentials](https://skillbuilder.aws/learn/JUV48NHGQY/aws-simulearn-cloud-computing-essentials/QB768XECES?parentId=SAJSTUCC44) (1h, completed on December 23, 2026)
+
+#### Topics
+* Main characteristics of the AWS Cloud computing environment
+* Core benefits of AWS products and services
+* AWS Cloud services vs on-premises infrastructure
+* Practice Lab: static webpage hosting with Amazon S3

@@ -279,3 +279,13 @@ learn.microsoft.com/en-gb/training/modules/manage-security-controls-identity-acc
   * Database Services
 * Wrap-up
   * Knowledge check
+
+#### AWS SimuLearn: Cloud First Steps
+* [AWS SimuLearn: Cloud First Steps](https://skillbuilder.aws/learn/W94AYNMYDS/aws-simulearn-cloud-first-steps/B8K46VES8S?parentId=SAJSTUCC44) (1h, completed on December 23, 2026)
+
+#### Topics
+* Benefits of the AWS Global Infrastructure
+* AWS Regions vs Availability Zones
+* Amazon EC2 instances across multiple Availability Zones for high availability
+* Practice Lab: launching an EC2 instance with a user data script
+* DIY: second EC2 instance in a different Availability Zone of the same Region

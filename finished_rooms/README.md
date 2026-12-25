@@ -307,3 +307,12 @@ learn.microsoft.com/en-gb/training/modules/manage-security-controls-identity-acc
 * Advantages of VPC implementations
 * CIDR block notation and IP addressing
 * VPC traffic routing with gateways, NACLs, and security groups
+
+#### AWS SimuLearn: Computing Solutions
+* AWS SimuLearn: Computing Solutions (1h, completed on December 25, 2026)
+
+#### Topics
+* Amazon EC2 instance families and instance types
+* Scaling concepts and implementation strategies
+* Connection methods for Amazon EC2 instances
+* Instance type selection based on workload requirements

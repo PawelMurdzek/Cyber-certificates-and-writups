@@ -309,7 +309,7 @@ learn.microsoft.com/en-gb/training/modules/manage-security-controls-identity-acc
 * VPC traffic routing with gateways, NACLs, and security groups
 
 #### AWS SimuLearn: Computing Solutions
-* AWS SimuLearn: Computing Solutions (1h, completed on December 25, 2026)
+* [AWS SimuLearn: Computing Solutions](https://skillbuilder.aws/learn/NZ6D7QYABD/aws-simulearn-computing-solutions/YQA9623D5T?parentId=SAJSTUCC44) (1h, completed on December 25, 2026)
 
 #### Topics
 * Amazon EC2 instance families and instance types

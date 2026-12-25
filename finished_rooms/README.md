@@ -316,3 +316,13 @@ learn.microsoft.com/en-gb/training/modules/manage-security-controls-identity-acc
 * Scaling concepts and implementation strategies
 * Connection methods for Amazon EC2 instances
 * Instance type selection based on workload requirements
+
+#### AWS SimuLearn: Databases in Practice
+* [AWS SimuLearn: Databases in Practice](https://skillbuilder.aws/learn/6VTV7UQ6CY/aws-simulearn-databases-in-practice/3M6ZTC32MX?parentId=SAJSTUCC44) (1h, completed on December 25, 2026)
+
+#### Topics
+* Database types and their use cases on AWS
+* Multi-AZ deployments for Amazon RDS high availability
+* Amazon RDS read replicas for performance optimization
+* Managed vs. hosted database solutions
+* Database migration strategies with AWS DMS

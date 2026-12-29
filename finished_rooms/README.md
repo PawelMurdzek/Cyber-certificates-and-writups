@@ -326,3 +326,12 @@ learn.microsoft.com/en-gb/training/modules/manage-security-controls-identity-acc
 * Amazon RDS read replicas for performance optimization
 * Managed vs. hosted database solutions
 * Database migration strategies with AWS DMS
+
+#### AWS SimuLearn: Core Security Concepts
+* AWS SimuLearn: Core Security Concepts (1h, completed on December 29, 2026)
+
+#### Topics
+* IAM users, roles and groups and how to create them
+* Structure and components of IAM policies
+* AWS Shared Responsibility Model and compliance programs
+* IAM best practices for secure access management

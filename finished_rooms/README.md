@@ -328,7 +328,7 @@ learn.microsoft.com/en-gb/training/modules/manage-security-controls-identity-acc
 * Database migration strategies with AWS DMS
 
 #### AWS SimuLearn: Core Security Concepts
-* AWS SimuLearn: Core Security Concepts (1h, completed on December 29, 2026)
+* [AWS SimuLearn: Core Security Concepts](https://skillbuilder.aws/learn/3KYWQBTSTV/aws-simulearn-core-security-concepts/Q29T2DWZPK?parentId=SAJSTUCC44) (1h, completed on December 29, 2026)
 
 #### Topics
 * IAM users, roles and groups and how to create them

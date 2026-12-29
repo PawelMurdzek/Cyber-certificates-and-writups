@@ -335,3 +335,13 @@ learn.microsoft.com/en-gb/training/modules/manage-security-controls-identity-acc
 * Structure and components of IAM policies
 * AWS Shared Responsibility Model and compliance programs
 * IAM best practices for secure access management
+
+#### Introduction to AWS Identity and Access Management (IAM)
+* [Introduction to AWS Identity and Access Management (IAM)](https://skillbuilder.aws/learn/XFPX3M7HAQ/introduction-to-aws-identity-and-access-management-iam/DQJ3N5QRRU?parentId=SAJSTUCC44) (45m, completed on December 29, 2026)
+
+#### Topics
+* Exploring pre-created IAM users and groups
+* Inspecting managed and inline IAM policies applied to groups
+* Adding users to groups based on job function (S3 support, EC2 support, EC2 admin)
+* Signing in through the IAM users sign-in URL
+* Testing the effects of policies on access to Amazon S3 and Amazon EC2

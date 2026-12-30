@@ -345,3 +345,22 @@ learn.microsoft.com/en-gb/training/modules/manage-security-controls-identity-acc
 * Adding users to groups based on job function (S3 support, EC2 support, EC2 admin)
 * Signing in through the IAM users sign-in URL
 * Testing the effects of policies on access to Amazon S3 and Amazon EC2
+
+#### Fundamentals of Security on AWS
+* [AWS Solutions Architect - Fundamentals of Security on AWS](https://skillbuilder.aws/learn/3B33SJUS2V/aws-solutions-architect--fundamentals-of-security-on-aws/1YKQRRTHA7?parentId=SAJSTUCC44) (1h 30m, completed on December 30, 2026)
+
+#### Topics
+* Introduction
+  * Fundamentals of Security on AWS
+* Security Best Practices
+  * Module Introduction
+  * Security is Job Zero
+  * Security and the AWS Shared Responsibility Model
+  * Tech Talk: The Shared Responsibility Model
+* Access Control
+  * Module Introduction
+  * Protecting the AWS Root User
+  * Managing Access with IAM
+* Wrap-up
+  * Your Role in Action - Bringing It All Together
+  * Knowledge Check

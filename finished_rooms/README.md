@@ -386,3 +386,12 @@ learn.microsoft.com/en-gb/training/modules/manage-security-controls-identity-acc
 * Putting It All Together
   * Designing the Proof of Concept (POC)
   * Activity: Design a Basic Three-Tier Architecture
+
+#### AWS SimuLearn: Single-Page App
+* [AWS SimuLearn: Single-Page App](https://skillbuilder.aws/learn/ND365ZJBB6/aws-simulearn-singlepage-app/UT4MJDWTFW?parentId=SAJSTUCC44) (1h, completed on December 31, 2026)
+
+#### Topics
+* Debugging AWS Lambda functions with Amazon CloudWatch Logs
+* Identifying and resolving common Amazon API Gateway configuration errors
+* Building and deploying a single-page application with Amazon S3, API Gateway and Lambda
+* Fixing integration issues across Amazon S3, API Gateway, Lambda and DynamoDB

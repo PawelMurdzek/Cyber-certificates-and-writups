@@ -364,3 +364,25 @@ learn.microsoft.com/en-gb/training/modules/manage-security-controls-identity-acc
 * Wrap-up
   * Your Role in Action - Bringing It All Together
   * Knowledge Check
+
+#### Designing a Three-Tier Web Architecture
+* [AWS Solutions Architect - Designing a Three-Tier Web Architecture](https://skillbuilder.aws/learn/PQYQ64WVFD/aws-solutions-architect--designing-a-threetier-web-architecture/KH6CK2W6WM?parentId=SAJSTUCC44) (4h 30m, completed on December 31, 2026)
+
+#### Topics
+* Introduction
+  * Designing a Three-Tier Web Architecture
+  * Gathering the Customer Requirements
+* Building a Proof of Concept (POC)
+  * Module Introduction
+  * Network Requirements
+  * Compute Requirements
+  * Storage Requirements
+* Validating Requirements
+  * Module Introduction
+  * Monitoring
+  * Load Balancing
+  * Auto Scaling
+  * Resilience
+* Putting It All Together
+  * Designing the Proof of Concept (POC)
+  * Activity: Design a Basic Three-Tier Architecture

@@ -395,3 +395,11 @@ learn.microsoft.com/en-gb/training/modules/manage-security-controls-identity-acc
 * Identifying and resolving common Amazon API Gateway configuration errors
 * Building and deploying a single-page application with Amazon S3, API Gateway and Lambda
 * Fixing integration issues across Amazon S3, API Gateway, Lambda and DynamoDB
+
+#### AWS SimuLearn: Securing a Three-Tiered Architecture
+* [AWS SimuLearn: Securing a Three-Tiered Architecture](https://skillbuilder.aws/learn/FB9MQ41S9Z/aws-simulearn-securing-a-threetiered-architecture/NG4X64EDMC?parentId=SAJSTUCC44) (1h, completed on December 31, 2026)
+
+#### Topics
+* Securing a three-tier architecture with security groups and network access control lists
+* Components and use of security groups and network access control lists
+* Loose coupling as a security concept

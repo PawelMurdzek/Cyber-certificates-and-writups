@@ -403,3 +403,14 @@ learn.microsoft.com/en-gb/training/modules/manage-security-controls-identity-acc
 * Securing a three-tier architecture with security groups and network access control lists
 * Components and use of security groups and network access control lists
 * Loose coupling as a security concept
+
+#### Architecting Highly Available Multi-Tier Applications on AWS
+* [Architecting Highly Available Multi-Tier Applications on AWS](https://skillbuilder.aws/learn/V32MV5MZ6W/architecting-highly-available-multitier-applications-on-aws/M88JRR82HR?parentId=SAJSTUCC44) (3h, completed on January 2, 2027)
+
+#### Topics
+* Reviewing and running a pre-configured AWS CloudFormation template to deploy a virtual network across multiple Availability Zones
+* Creating a highly available, fully managed Amazon RDS database
+* Creating an Amazon EFS file system as a shared NFS storage layer for the application tier
+* Creating an Application Load Balancer
+* Creating a launch template using CloudFormation
+* Configuring an Auto Scaling group and a scaling policy for the application servers
